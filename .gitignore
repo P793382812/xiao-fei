@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# 单文件打包版（73MB，不进仓库）
+小飞绘本_分享版.html
+
+# Claude Code 工具目录
+.claude/
