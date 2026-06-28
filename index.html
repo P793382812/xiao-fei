@@ -914,7 +914,7 @@ function goTo(target, dir) {
     cur = target;
     AUDIO.show(cur);
     if (autoRead && cur >= 1 && cur <= 18)
-      AUDIO.toggle(`绘本配音/audio${String(cur).padStart(2, '0')}.mp3`);
+      AUDIO.toggle(`audio/audio${String(cur).padStart(2, '0')}.mp3`);
     busy = false;
     updateNum();
     initIact(cur);
@@ -1368,7 +1368,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('read-btn').addEventListener('click', e => {
     e.stopPropagation();
     if (cur >= 1 && cur <= 18)
-      AUDIO.toggle(`绘本配音/audio${String(cur).padStart(2, '0')}.mp3`);
+      AUDIO.toggle(`audio/audio${String(cur).padStart(2, '0')}.mp3`);
   });
 
   // 背景音乐
